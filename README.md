@@ -76,7 +76,7 @@ is the only kind of remembering that counts.
 
 The account holds 5,496 repos (created 2024-12-29). This index maps the
 lineage by: a full metadata census of the account; the ten repos Casey
-named, read deeply by a survey lane; ~60 further lineage repos digested by
+named, read deeply by a survey lane; 75 further lineage repos digested by
 a **local model on the Thor** (Qwen3-Coder-30B — no frontier tokens were
 spent on bulk reading, per the fleet's economics); and a hand-check of a
 sample of those digests against the repos themselves. Numbers, sample and
