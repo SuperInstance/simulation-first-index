@@ -49,8 +49,11 @@ fiction as a research method (`quilt-fiction`). In Dec 2026 the same
 doctrine, aimed at work instead of perception, becomes **game night** and
 the **stage**: predict in fiction, commit in reality, remember only what
 the predictions survived. The deep survey behind this verdict is
-[`2026-12-27-operational-fiction-corpus.md`](https://github.com/SuperInstance/synergy-brainstorming/blob/main/NOTES/2026-12-27-operational-fiction-corpus.md);
-the verdict it reaches, and this index adopts, is **descendant** — tonight
+`2026-12-27-operational-fiction-corpus.md` in
+[`synergy-brainstorming`](https://github.com/SuperInstance/synergy-brainstorming)'s
+NOTES (committed locally the same night; it lands on GitHub with the
+current push batch — if the file isn't there yet, that's the batch, not
+the record). The verdict it reaches, and this index adopts, is **descendant** — tonight
 did not invent this; tonight remembered it, which by the doctrine itself
 is the only kind of remembering that counts.
 
