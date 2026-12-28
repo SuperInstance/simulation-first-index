@@ -22,7 +22,7 @@ A minimal agent landing here can navigate the whole lineage from this page.
    stage (Dec 2026). Gaps in the record are recorded as gaps.
 2. **[REPOS.md](REPOS.md)** — the per-repo table: every mapped repo with
    its era, what it is, its status, and its relation to the current stack
-   (ancestor / sibling / absorbed / superseded / still-live).
+   (ancestor / sibling / absorbed / superseded / still-live / no-relation).
 3. **[VOCABULARY.md](VOCABULARY.md)** — how each era's own index
    (`superinstance-index`, `oracle1-index`, `repo-docs`, `quilt-atlas`, …)
    understood the same projects differently. This index indexes the indexes.
@@ -30,6 +30,12 @@ A minimal agent landing here can navigate the whole lineage from this page.
    much of it to trust: which parts a local model digested, which parts
    were read by hand, and the measured error rate of the sample checked
    against primary sources.
+5. **[FAMILIES.md](FAMILIES.md)** — the repos clustered into families:
+   shared motif, doctrine, mechanism, fate. Most of the estate will
+   prove no-relation; the families say so plainly.
+6. **[THESAURUS.md](THESAURUS.md)** — the same idea in each era's words:
+   the synonym sets the dig searches by, and a record of how the
+   thinking migrated.
 
 ## The lineage in one paragraph
 
