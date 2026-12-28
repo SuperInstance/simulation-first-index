@@ -23,6 +23,14 @@ The idea enters the record as a *game master's memory*:
   Fifteen kilobytes. The whole later edifice — persistent characters, a world
   that continues between sessions, a record the next session reads — is already
   named here, as bookkeeping for an AI dungeon master.
+- `activelog-claude` (2025-08-19) — the *Log family's second member, and its
+  working one: an autonomous goal-processing loop over logs (classify,
+  summarise, extract insight), built the day after DMLog-AI.
+- `activelog` (2025-08-23) — the family's named system, and a shell: no code,
+  no README; an Apr-2026 fleet charter is its only content. The name was
+  registered in Era 1 and the system lived in its siblings
+  (`activelog-backend` followed 2026-01-10, `activelog-agent` 2026-05-03).
+  See FAMILIES.md for the *Log family whole.
 - `SuperInstanceEco` (2025-08-31) — an 8 MB "Research project"; the ecosystem
   framing arrives early.
 - `DMLog` (2025-10-22) — a D&D simulator whose AI characters develop through
@@ -38,13 +46,21 @@ The idea enters the record as a *game master's memory*:
 - `ec2mud` (2025-10-26) — a MUD (multi-user dungeon) game engine on EC2
   infrastructure. The world-as-text-server, a year before the stage.
 
+Also in Era 1's record, and not of the line: `amplify-fishingtool`
+(2025-08-12), an AWS starter template with a fishing description — the
+fishing tooling's second repo. See FAMILIES.md (the fishing tools).
+
 ## Era 2 — Bootstrap winter (Nov – Dec 2025)
 
 - `bootstrap` (2025-11-10) — minimal agent initialization and self-hosting.
 - `SmartCRDT` (2025-12-22) — CRDTs for self-improving AI; still pushed to in
   Dec 2026.
-- `CognitiveEngine` (2025-12-26), `lucineer-flagship` (2025-12-26),
-  `HOLOS` (2025-12-31) — "Big Brain models on Small Body hardware by embracing
+- `CognitiveEngine` (repo 2025-12-26; content New Year's Day 2026) — a
+  five-level abstraction stack with knowledge-tensor operations: the January
+  cognition layer founded in a December shell. `lucineer-flagship` (repo
+  2025-12-26; content Apr 2026) — a mirror of the Lucineer branch's
+  Capitaine, the repo-agent flagship. `HOLOS` (2025-12-31, first commits
+  that night) — "Big Brain models on Small Body hardware by embracing
   the noise and reconstructing the signal."
 
 ## Era 3 — The January foundings (Jan 2026)
