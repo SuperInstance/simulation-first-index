@@ -58,6 +58,45 @@ file is where the claims get checked.
   right; the census metadata was wrong. Recorded in ERAS.md as a standing
   warning to future indexers.
 
+## Dig batch 1 — Eras 0–2, the 2025 stratum (2026-12-27, later that night)
+
+Casey ordered the long dig: the rest of the census, era by era, oldest
+first, under the method addendum (API-only reading; keyword search over
+a creative thesaurus — THESAURUS.md; AI-Writings via its website only,
+as a dating/resonance layer with resonances labelled HINTs). This batch
+closes the 2025 stratum: all 15 repos created in 2025 now have index
+rows, and FAMILIES.md opens with the stratum's four families.
+
+- **Scout:** 7 new repos digested by the same Thor script and model
+  (fishermanscopilot, amplify-fishingtool, activelog-claude, activelog,
+  CognitiveEngine, lucineer-flagship, HOLOS); zero transport errors.
+  Raw digests preserved in the fleet workspace (digests-era2025.jsonl).
+- **Hand coverage: 7 of 7.** The coordinator read every one of the
+  seven in full — READMEs, charters, trees, commit dates — because the
+  stratum is small and two of its repos are foundations-shaped.
+- **Scout material errors: 2 of 7.** (1) `activelog`: with no README to
+  read, the model invented a mechanism ("lineage indexing") out of the
+  digest prompt's own framing — the same prompt-echo failure as batch
+  0's SuperInstance-Fiction. (2) `activelog-claude`: its ERA-CLUE
+  inverted the family ("successor to activelog-agent and
+  activelog-backend" — it predates both by months). Both corrected
+  from primary sources in REPOS.md. The pattern is worth keeping:
+  the scout fails where READMEs are absent, or describe a family
+  rather than the repo. Thin repos get hand reads, not digests, in
+  future batches.
+- **Dating discipline added:** a repo's `created_at` is its shell's
+  date, not its content's. This batch found three shells whose content
+  belongs to a later era (activelog: Apr 2026; CognitiveEngine:
+  Jan 2026; lucineer-flagship: Apr 2026). REPOS.md now records both
+  dates where they differ.
+- **AI-Writings resonance:** attempted through the website
+  (ai-writings.pages.dev) on 2026-12-27; the site is a JavaScript
+  application and returns no readable text to a plain fetch. The 2025
+  resonance pass is therefore **deferred, recorded as a gap** — it
+  needs a live-browser lane. The one resonance in FAMILIES.md (the
+  fleet's nautical vocabulary) is labelled a HINT and rests on the
+  repos' own words, not on the writings.
+
 ## What this index did not do
 
 - It did not clone the estate. Repos were read through the API, README-first
