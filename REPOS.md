@@ -24,7 +24,9 @@ index · **census** = account metadata only (not read).
 | `ec2mud` | 2025-10-26 | MUD game engine; in its current form the browser web face of the holodeck fleet (Socket.IO, standalone server or holodeck-core bridge) | shipped | ancestor — first MUD in the record | scout + hand |
 | `bootstrap` | 2025-11-10 | Minimal agent initialization / self-hosting starter kit | prototype | sibling | scout |
 | `SmartCRDT` | 2025-12-22 | CRDTs for distributed AI agent state: partition-tolerant convergent shared state (TS/Python monorepo); still pushed to Dec 2026 | prototype | sibling — the shared-state substrate the later ledger thinking draws on | scout |
-| `Murmur` | 2026-01-01 | Self-improving knowledge system: "Knowledge Tensors", a self-populating wiki/bulletin (TensorDB) | prototype | sibling | scout |
+| `Murmur` | 2026-01-01 | Self-populating TensorDB wiki + bulletin board for the fleet: a knowledge store that organises itself — content addressed as a tensor (@superinstance/knowledge-tensor), auto-organisation, semantic linking, module registry; charter: "Knowledge Tensors for self-improving agents"; a working Next.js app (not a sketch), still pushed to Sep 2026; carries an experiments/critical-mass line | prototype (built, working) | sibling — the knowledge-tensor address line; kin of the tensor-address programme | survey (addendum 2026-12-27) |
+| `Spreader-tool` | 2026-01-04 | Intelligence tiling for PLATO rooms: deadband detection (KPI monitoring with hysteresis), **Frozen Context Windows** — immutable copy-on-write snapshots of a room's reasoning state — and seed locking: validated checkpoints ("Seeds") deployed fleet-wide; pure Python, zero dependencies; pushed to Oct 2026 | shipped | **ancestor** — the frozen-state line starts here, and the deadband discipline with it | survey (addendum 2026-12-27) |
+| `frozen-model-rl` | 2026-01-10 | RL with frozen foundation models: efficient adaptation without fine-tuning — the frozen line at the model layer, same month | prototype | sibling | census (addendum 2026-12-27) |
 
 ## Era 4: the MUD becomes infrastructure (Apr 2026)
 
@@ -61,12 +63,14 @@ index · **census** = account metadata only (not read).
 | `signal-chain` | 2026-05-17 | The Signal Chain Thesis: every room needs a dial for model vs code; the dial routes the *kind of attention*, not execution | shipped thesis + code | absorbed — the dial became game night's crystallisation dial | survey |
 | `signal-chain-integration` | 2026-05-20 | OpenShell packaging of holonomy-consensus (zero-holonomy agreement, trust vectors, tile lifecycle) | shipped, quiet since Jul 2026 | superseded — a wrapper whose host never adopted it; its lesson is cited in the survey | survey |
 | `plato-nervous` | 2026-05-30 | A room's nervous system: Sensor → Deadband → Nano → LoRA → Fleet → Cloud; resolutions become tiles, tiles become distillation data | shipped crate + design corpus | ancestor — the M5 escalation ladder's reference implementation | survey |
+| `murmur-protocol` / `murmur-protocol-v2` | 2026-05-30 | The Murmur knowledge-tensor idea protocolised (v2 same day; a lau- port followed 2026-05-31) | prototype | sibling | census (addendum 2026-12-27) |
 | `plato-signal-chain` | 2026-05-30 | Composable 5-layer signal-chain pipeline for PLATO rooms | — | sibling | census |
 | `a2a-signal-chain` | 2026-05-30 | A2A-native signal chain for Plato room communication | — | sibling | census |
 | `lau-plato-nervous` | 2026-06-01 | The lau-family plato-nervous port | — | sibling | census |
 | `ternary-predict` | 2026-06-05 | Prediction-first perception: simulate → sense → only prediction error surfaces; ternary outcome per channel, adaptive deadband | shipped crate | absorbed — its predict/confirm lifecycle is the stage's scoring loop, formalised | survey + scout |
 | `constraint-theory-py` | 2026-05-13 | Constraint theory library: Eisenstein integers, constraint satisfaction, "simulation-first prediction" (167 tests) | shipped | absorbed | scout |
 | `describe-device` | 2026-05-08 | PLATO Prototyping Lab: natural language → constraint program → wiring diagram → simulation → firmware | prototype | sibling — fiction-first engineering for devices, in May | scout |
+| `fleet-murmur` | 2026-05-06 | The Murmur line as fleet infrastructure: CCC agent workspace — logs, bottles, fleet coordination data ("not a library") | workspace | sibling | census (addendum 2026-12-27) |
 | `bare-metal-plato` | 2026-05-08 | Tiny C PLATO client for ESP32/RP2040; embodiment protocol: agents discover IoT devices *as MUD rooms* | prototype | sibling — direct kin of the Dec 2026 edge-fleet work | scout |
 | `construct` | 2026-05-16 | "The Construct — blank PLATO shell for any agent": declarative multi-agent topologies | prototype | sibling | scout |
 | `plato-puppeteer` | 2026-05-29 | Desktop-to-MUD translation: UI elements become rooms, objects, exits, NPCs — the *puppet* pattern, a character driven by an outside hand | shipped | sibling — the director pattern, named in May | scout |
@@ -113,6 +117,8 @@ presence, permissions, and persistence. The stage's room discipline
 | `mavis-sfm` | 2026-09-23 | The SFM statement: cellular agents treat internal state as reality, inputs as verifiers rather than triggers | prototype | sibling | scout |
 | `mavis-erised` | 2026-09-23 | Agent playground: zero-shot agents reach for tools; instincts captured, tool yokes moved to match | prototype | sibling | scout |
 | `quilt-fiction` | 2026-09-26 | "The quilt as operational fiction — instances-as-sheets": a quilt instance *is* a cast member; federation = scenes between instances; Delta protocol and exclusion results produced by play-testing the engine as fiction | working workspace | ancestor — fiction as a research method | survey |
+| `quilt-murmur` | 2026-09-26 | "The murmur lineage, metamorphosed into a reactive spreadsheet mesh — twelve vessels, one flying quilt": the TensorDB knowledge line lands on the quilt substrate | prototype | sibling — Murmur's direct descendant in the quilt line | census (addendum 2026-12-27) |
+| `murmuration` | 2026-09-30 | The Murmur name taken up again in autumn (census-level only; not read) | — | sibling | census (addendum 2026-12-27) |
 | `quilt` | 2026-08-17 | The quilt engine: reactive typed cellular runtime (spreadsheet of live capabilities) | prototype (0.3.3 line) | sibling — the substrate quilt-fiction plays on | scout |
 | `quilt-cortex` | 2026-09-25 | Tri-nervous-system decision framework (typed judgments, narrative review, tie-breaking) | shipped | sibling | scout |
 | `quilt-tutor` | 2026-08-20 | Quilt's cell model re-implemented in TUTOR, the 1970s PLATO system's language — the historical PLATO, honoured | prototype | sibling | scout |
@@ -136,6 +142,31 @@ presence, permissions, and persistence. The stage's room discipline
 | `synergy-brainstorming` | — | The fleet's notes repo; holds the game-night corpus (design, interconnections, season-loan economics, the surveys this index draws on) | live | still-live | census |
 | `constraint-native-papers` | — | Papers 01–12: the constraint-native programme that gave game night its referee discipline | live | still-live | census |
 
+## The second account — Lucineer (the branch run off the Orin)
+
+The original census covered the `SuperInstance` user account only. A second
+account, **`Lucineer`** (GitHub user, created 2026-03-21, 634 public repos),
+was run off the Orin as the dad-and-kid workshop's account — Casey's fork of
+the ecosystem, and his son Magnus's home account. It is a *branch* of the
+lineage, not a footnote to it: whole families exist only there (the *Log
+companions, cocapn vessels, a ~140-repo `cuda-*` fleet of GPU-native agent
+organs), and at least one of tonight's ancestors — frozen intelligence —
+lives there, not here. Surveyed read-only 2026-12-27; the son's repos are
+indexed, never touched. Source for this section: **survey (addendum
+2026-12-27)** unless marked census.
+
+| Repo | Created | What it is | Status | Relation | Source |
+|---|---|---|---|---|---|
+| `SuperInstance/Lucineer` (bridge, on this account) | 2026-03-13 | "Train Agents with Deterministic Gameplay": constraint-based learning environments on Cloudflare Workers — transparent rule-based scoring ("rules over opinions", no hidden LLM judges), fork-first workflow (fork any experiment's complete state, replay it perfectly), self-contained runtime | shipped | **ancestor** — deterministic scoring + forkable state, the stage's scoring conscience in March form | survey (addendum) |
+| `Lucineer/cocapn` | 2026-03-29 | The repo-first agent: "grow an agent in a repo using the repo itself as the muscle-memory" — wiki for knowledge, repos for skills, git as the agent infrastructure; the branch account's founding pattern | shipped | sibling — the repo-as-world doctrine, parallel coinage | survey (addendum) |
+| `Lucineer/craftmind` (+ family) | 2026-03-25 | Modular Minecraft bot framework (pathfinder, state machine, plugins, LLM brain) + a family of CraftMind vessels (studio, courses, researcher, fishing, herding, ranch, circuits, discgolf) | shipped family | sibling — the workshop's playground line | census (addendum) |
+| the `*log-ai` family (Lucineer) | 2026-03-26 – 04-03 | The January *Log idea re-founded as companions: dmlog-ai, studylog-ai, makerlog-ai, playerlog-ai, reallog-ai, businesslog-ai, personallog, and ~30 more (cooklog, gardenlog, petlog, healthlog…) — one companion per domain, each "part of the Lucineer ecosystem" | shipped family | sibling — Era 3's logging substrate, grown into companions | census (addendum) |
+| `Lucineer/frozen-intelligence` | 2026-04-09 | **The Frozen Intelligence**: mask-locked inference as a vessel class — a chip-design toolchain (31 stdlib Python modules + CLI + tests) that compiles model weights into metal interconnect: "the chip IS the agent." Vessel classes Scout 1B/<1W → Captain 13B/10W; TLMM table-lookup matmul, yield-aware swarm tiling (GOLD/SILVER/BRONZE/SCRAP die binning), zero boot time | built prototype (one-day build, 2026-04-09) | sibling — the frozen conviction at the silicon layer (see the frozen verdict in the addendum survey) | survey (addendum) |
+| `Lucineer/cuda-intelligence` | 2026-04-09 | Rust+CUDA rebuild of frozen-intelligence — GPU yield simulation, thermal analysis, fault injection, weight compilation, DRC | prototype | sibling — frozen-intelligence's own descendant, same week | census (addendum) |
+| the `cuda-*` fleet (Lucineer) | 2026-04 – | ~140 repos: GPU-native agent organs one per repo (cuda-decision, cuda-reflex, cuda-memory-fabric, cuda-provenance, cuda-snapshot, cuda-trust, cuda-dream-cycle…) — the frozen/vessel programme exploded into a parts catalogue | census-level | sibling — a parts bin the fabric may yet draw on | census (addendum) |
+| `Lucineer/OpenSkyFlight` | 2026-10-05 | Magnus's flight simulator: browser 3D flight over real-world terrain (Three.js, satellite imagery, Terrarium elevation, adaptive LOD, aircraft HUD), no install — the dad-and-kid workshop's flagship product | shipped, live | sibling — the branch's own destination, not the fleet's tool | census (addendum) |
+| `Lucineer/luciddreamer-ai` | 2026-04-01 | Cocapn vessel — "accumulated context IS the product"; Casey's playground fork of the workshop line | shipped | sibling | census (addendum) |
+
 ## Named but not found in this census — gaps, recorded as gaps
 
 - **`zero-poc`** — the stage was evolved from it on 2026-12-27 and its record
@@ -147,6 +178,11 @@ presence, permissions, and persistence. The stage's room discipline
   Pincher material in this account lives inside `character-build`,
   `cocapn-traps`, and the PurplePincher programme repos; the Pincher system
   proper is likewise outside this account's public record as censused.
+- **The Lucineer account's bulk** — the second account (634 repos) was
+  outside the original census by construction. The 2026-12-27 addendum
+  surveyed its load-bearing repos (above); the long tail — most of the
+  `cuda-*` fleet and the *Log companions beyond the named families — remains
+  census-level only. Recorded as a partially closed gap.
 - **`plato-server` / the live PLATO room server (:8847)** — referenced by
   `zeroclaw-agent-early-version`'s architecture doc and by `plato-sdk`;
   the server itself is not a public repo in this census under that name.

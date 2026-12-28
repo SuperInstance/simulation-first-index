@@ -54,6 +54,14 @@ A burst on 2026-01-01: `SuperInstanceCore`, `SwarmOrchestration`, `Murmur`
 (PersonalLog, MakerLog, StudyLog, PlayerLog, BusinessLog, RealLog) — logging
 as the substrate of memory, tried in a dozen flavours at once.
 
+Three days later (2026-01-04) `Spreader-tool` adds the era's most durable
+mechanism: watching PLATO rooms for the deadband between rules and real
+intelligence, and **freezing** what works — Frozen Context Windows (immutable
+snapshots of room reasoning) and locked Seeds deployed fleet-wide. The
+frozen-state line — spreader's windows, saddle's frozen bundles (Aug 2026),
+tonight's liquid-cell state-freeze — starts here, in January, as a Python
+library with zero dependencies.
+
 ## Era 4 — The account maps itself, first generation (Apr 2026)
 
 - `superinstance-index` (2026-04-10) — 209 repos in a category tree
@@ -145,3 +153,21 @@ The doctrine is named and standardised, in the fleet's own banner:
 - This index (2026-12-27) — the first index whose organising question is not
   "what do we have" but "where did this one idea come from, and what did
   each era understand it to be."
+
+## The branch — the Lucineer account (Mar 2026 – , parallel to Eras 4–8)
+
+While the main account ran Eras 4–8, a second account ran in parallel from
+the Orin: **`Lucineer`** (created 2026-03-21; 634 public repos) — the
+dad-and-kid workshop's account, Casey's fork and his son Magnus's home.
+Its eras rhyme with the main line's: a founding burst (the CraftMind family
+and the *Log companions, Mar 25 – Apr 3), the cocapn repo-first agent
+pattern (Mar 29), and on 2026-04-09 its most distinctive artefact —
+`frozen-intelligence`, the conviction that proven cognition should be
+frozen into an artefact, taken to silicon: weights compiled into metal,
+"the chip IS the agent." The main account had stated the same conviction
+at the software layer three months earlier (Spreader-tool's Frozen Context
+Windows, Jan 2026); the branch account restated it as hardware. In autumn
+the branch produced its own destination: Magnus's `OpenSkyFlight`
+(2026-10-05). The branch was absent from this index's original census —
+an account-scope gap, partially closed by the 2026-12-27 addendum survey;
+its long tail remains census-level (see REPOS.md, the branch section).
